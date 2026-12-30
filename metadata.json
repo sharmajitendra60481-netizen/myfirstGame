@@ -1,0 +1,6 @@
+{
+  "name": "Porsche 911 Turbo Drive",
+  "description": "3D Babylon.js open-world driving game featuring city districts, coastal beach, ocean waves, forests, mountains, and an on-foot rigged character.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
